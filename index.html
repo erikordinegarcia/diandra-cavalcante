@@ -17,7 +17,7 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="assets/images/hero-1.jpg" />
-    <meta name="theme-color" content="#4F6377" />
+    <meta name="theme-color" content="#97675D" />
 
     <link rel="icon" type="image/png" href="assets/logo/favicon.png" />
 
@@ -29,7 +29,7 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="css/style.css?v=1" />
+    <link rel="stylesheet" href="css/style.css?v=2" />
   </head>
   <body>
     <!-- Pular para o conteúdo (acessibilidade) -->
@@ -41,7 +41,7 @@
     <header class="header" id="header">
       <div class="container header__inner">
         <a href="#inicio" class="logo" aria-label="Dra. Diandra Cavalcante - Página inicial">
-          <img src="assets/logo/logo.png" alt="Dra. Diandra Cavalcante — Psiquiatria" class="logo__img" />
+          <img src="assets/logo/logo-h.png" alt="Diandra Cavalcante — Saúde Mental" class="logo__img" />
         </a>
 
         <nav class="nav" id="nav" aria-label="Navegação principal">
@@ -116,7 +116,7 @@
         <div class="hero__media">
           <img
             src="assets/images/hero-1.jpg"
-            alt="Dra. Diandra Cavalcante sentada, sorrindo, com blazer preto"
+            alt="Dra. Diandra Cavalcante sorrindo, de camisa branca"
             class="hero__image"
           />
         </div>
@@ -124,7 +124,7 @@
         <div class="container hero__inner">
           <div class="hero__content">
             <h1 class="hero__logo">
-              <img src="assets/logo/logo.png" alt="Dra. Diandra Cavalcante — Psiquiatria" />
+              <img src="assets/logo/logo.png" alt="Diandra Cavalcante — Saúde Mental" />
             </h1>
             <span class="hero__line" aria-hidden="true"></span>
             <p class="hero__lead">
@@ -266,47 +266,55 @@
             </p>
           </div>
 
+          <div class="spec-carousel" data-animate>
+            <button type="button" class="spec-carousel__btn spec-carousel__btn--prev" aria-label="Áreas anteriores" disabled>
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
+            <button type="button" class="spec-carousel__btn spec-carousel__btn--next" aria-label="Próximas áreas">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
           <div class="specialties__grid">
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">01</span>
               <h3>Ansiedade</h3>
               <p>Preocupação excessiva, alerta constante, dificuldade de desacelerar e sintomas físicos persistentes.</p>
             </article>
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">02</span>
               <h3>Depressão</h3>
               <p>Cansaço persistente, perda de prazer, alterações no sono e no apetite, esgotamento emocional.</p>
             </article>
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">03</span>
               <h3>TDAH em adultos</h3>
               <p>Desatenção, dificuldade de organização, procrastinação e sensação contínua de sobrecarga mental.</p>
             </article>
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">04</span>
               <h3>TEA em adultos</h3>
               <p>Sobrecarga sensorial, exaustão após interações sociais e diagnósticos frequentemente tardios.</p>
             </article>
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">05</span>
               <h3>Transtorno bipolar</h3>
               <p>Oscilações de humor e energia com impacto na vida pessoal, profissional e nos vínculos.</p>
             </article>
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">06</span>
               <h3>Transtornos de personalidade</h3>
               <p>Padrões persistentes de funcionamento emocional e relacional que geram sofrimento e conflitos frequentes.</p>
             </article>
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">07</span>
               <h3>Burnout</h3>
               <p>Esgotamento físico e emocional decorrente de estresse crônico, em especial no contexto profissional.</p>
             </article>
-            <article class="spec-card" data-animate>
+            <article class="spec-card">
               <span class="spec-card__num">08</span>
               <h3>Crianças e adolescentes</h3>
               <p>Avaliação individualizada que considera o desenvolvimento e os contextos familiar, escolar e emocional.</p>
             </article>
+          </div>
           </div>
 
           <div class="specialties__note" data-animate>
@@ -662,6 +670,20 @@
           </div>
         </div>
       </section>
+      <!-- ============================================= -->
+      <!-- AVISO DE EMERGÊNCIA -->
+      <!-- ============================================= -->
+      <section class="emergency" aria-label="Aviso de emergência">
+        <div class="container">
+          <div class="emergency__box">
+            <svg class="emergency__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L22 20H2L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" /><path d="M12 10V14M12 17V17.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+            <p>
+              <strong>Em caso de emergência,</strong> procure o pronto-socorro mais próximo ou ligue
+              para o <a href="tel:188">CVV (188)</a> — Centro de Valorização da Vida (24h, gratuito).
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- ============================================= -->
@@ -670,7 +692,7 @@
     <footer class="footer">
       <div class="container footer__inner">
         <div class="footer__brand">
-          <img src="assets/logo/logo-claro.png" alt="Dra. Diandra Cavalcante — Psiquiatria" class="footer__logo" />
+          <img src="assets/logo/logo-claro.png" alt="Diandra Cavalcante — Saúde Mental" class="footer__logo" />
         </div>
 
         <nav class="footer__nav" aria-label="Navegação do rodapé">
@@ -715,6 +737,6 @@
       </svg>
     </a>
 
-    <script src="js/script.js?v=1"></script>
+    <script src="js/script.js?v=2"></script>
   </body>
 </html>

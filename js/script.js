@@ -120,6 +120,29 @@ document.addEventListener('DOMContentLoaded', function () {
   /* ---------------------------------------------------------------
      6. PERGUNTAS FREQUENTES (acordeão — abre uma por vez)
      --------------------------------------------------------------- */
+  /* ---------- Carrossel das áreas de atuação ---------- */
+  var carousel = document.querySelector('.spec-carousel');
+  if (carousel) {
+    var track = carousel.querySelector('.specialties__grid');
+    var prevBtn = carousel.querySelector('.spec-carousel__btn--prev');
+    var nextBtn = carousel.querySelector('.spec-carousel__btn--next');
+    var step = function () {
+      var card = track.querySelector('.spec-card');
+      var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      return card ? card.getBoundingClientRect().width + gap : track.clientWidth;
+    };
+    var updateButtons = function () {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      prevBtn.disabled = track.scrollLeft <= 2;
+      nextBtn.disabled = track.scrollLeft >= max;
+    };
+    prevBtn.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    nextBtn.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(updateButtons); }, { passive: true });
+    window.addEventListener('resize', updateButtons);
+    updateButtons();
+  }
+
   var faqItems = document.querySelectorAll('.faq__item');
   faqItems.forEach(function (item) {
     var btn = item.querySelector('.faq__question');
