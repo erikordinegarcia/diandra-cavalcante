@@ -120,14 +120,14 @@ document.addEventListener('DOMContentLoaded', function () {
   /* ---------------------------------------------------------------
      6. PERGUNTAS FREQUENTES (acordeão — abre uma por vez)
      --------------------------------------------------------------- */
-  /* ---------- Carrossel das áreas de atuação ---------- */
-  var carousel = document.querySelector('.spec-carousel');
-  if (carousel) {
-    var track = carousel.querySelector('.specialties__grid');
-    var prevBtn = carousel.querySelector('.spec-carousel__btn--prev');
-    var nextBtn = carousel.querySelector('.spec-carousel__btn--next');
+  /* ---------- Carrossel (relatos) com setas ---------- */
+  document.querySelectorAll('.carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.carousel__track');
+    var prevBtn = carousel.querySelector('.carousel__btn--prev');
+    var nextBtn = carousel.querySelector('.carousel__btn--next');
+    if (!track || !prevBtn || !nextBtn) return;
     var step = function () {
-      var card = track.querySelector('.spec-card');
+      var card = track.firstElementChild;
       var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
       return card ? card.getBoundingClientRect().width + gap : track.clientWidth;
     };
@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', function () {
     track.addEventListener('scroll', function () { window.requestAnimationFrame(updateButtons); }, { passive: true });
     window.addEventListener('resize', updateButtons);
     updateButtons();
-  }
+  });
 
   var faqItems = document.querySelectorAll('.faq__item');
   faqItems.forEach(function (item) {
