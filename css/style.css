@@ -156,6 +156,8 @@ input, textarea, button { font-family: inherit; font-size: inherit; }
 
 .btn--primary { background: var(--primary); color: var(--white); box-shadow: 0 8px 20px rgba(151, 103, 93, 0.25); }
 .btn--primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 12px 24px rgba(151, 103, 93, 0.32); }
+.btn--green { background: var(--deep-sage); box-shadow: 0 8px 20px rgba(75, 91, 81, 0.25); }
+.btn--green:hover { background: #3C4A41; box-shadow: 0 12px 24px rgba(75, 91, 81, 0.32); }
 
 .btn--ghost { background: transparent; color: var(--primary); border-color: var(--border); }
 .btn--ghost:hover { border-color: var(--primary); }
